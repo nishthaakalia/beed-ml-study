@@ -1,6 +1,6 @@
 # BEED paper: changes from version 1 to version 2 (internal note — do not upload)
 
-This file is for Rishabh only. The paper and supplement themselves are written as a **first submission**: they contain no
+This file is for Nishtha Kalia only. The paper and supplement themselves are written as a **first submission**: they contain no
 reference to an earlier version.
 
 Files in this folder:
@@ -127,11 +127,11 @@ sbbsindia.in/docs/BioAi-2026__compressed.pdf). The paper body is ≈ 5,400 words
 - Conclusion recommendation (v): pre-specify the model and report rolling-origin or CV estimates.
 - Limitations: selection-rule timing, integer-lattice artefact, partial CHB-MIT search, deep-model shortcuts.
 - SHAP/ablation labelled as a descriptive LightGBM with default settings.
-- Camera-ready byline: Rishabh Aryan's name, affiliation, email, ORCID; co-author/supervisor placeholders remain.
+- Camera-ready byline: Nishtha Kalia's name, affiliation, email, ORCID; co-author/supervisor placeholders remain.
 - Anonymised version: author block and acknowledgements removed, repository link withheld, DOCX creator/lastModifiedBy
   and PDF Author empty, identity search clean (DOCX, PDF, supplement, zip).
 
-## Still to do (Rishabh)
+## Still to do (Nishtha Kalia)
 - **Placeholders:** co-author and supervisor names and ORCIDs; repository URL / DOI and code licence (paper and archive
   README "[choose licence, e.g. MIT]"); funding; AI-use declaration ("[Placeholder…]"); COI ("[Authors to confirm.]").
 - **Title** still contains "Lightweight" (kept to match the CMT registration).
