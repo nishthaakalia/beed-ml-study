@@ -1,5 +1,5 @@
 /* BEED ML Study: results explorer. All data comes from web/data.js (built from the real result files). */
-const BLUE = "#3E6FD8", PERI = "#8FA8F0", NAVY = "#1E3A6E", MIST = "#C9D6FA";
+const BLUE = "#1F3A8A", PERI = "#9E1B32", NAVY = "#0F1B3D", MIST = "#E3D8BE";
 
 // ---- headline stats
 (function () {

@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🧠 BEED ML Study
+# BEED ML Study
 
 ### Shortcuts and Temporal Leakage in the Bangalore EEG Epilepsy Dataset: a Provenance Audit and Leakage-Aware Benchmark of Lightweight Seizure-Type Classifiers
 
@@ -10,8 +10,9 @@
 ![Dataset](https://img.shields.io/badge/data-UCI%20BEED%20(included)-success)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 
-[![Live results explorer](https://img.shields.io/badge/Live-results%20explorer-6495ED?style=for-the-badge&logo=githubpages&logoColor=white)](https://nishthaakalia.github.io/beed-ml-study/)
-[![SSRN preprint](https://img.shields.io/badge/Preprint-SSRN%207736139-3E6FD8?style=for-the-badge&logo=readthedocs&logoColor=white)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736139)
+[![Live results explorer](https://img.shields.io/badge/Live-results%20explorer-2E4FA8?style=for-the-badge&logo=githubpages&logoColor=white)](https://nishthaakalia.github.io/beed-ml-study/)
+[![SSRN preprint](https://img.shields.io/badge/Preprint-SSRN%207736139-1F3A8A?style=for-the-badge&logo=readthedocs&logoColor=white)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736139)
+[![Portfolio website](https://img.shields.io/badge/Portfolio-nishthaakalia.github.io-E8B04A?style=for-the-badge&logo=googlechrome&logoColor=0F1B3D)](https://nishthaakalia.github.io/)
 
 [![Screenshot of the live BEED ML Study results explorer](docs/screenshots/site_top.png)](https://nishthaakalia.github.io/beed-ml-study/)
 
@@ -21,7 +22,7 @@
 
 ---
 
-## 🙋‍♀️ What I built
+## What I built
 This is my research archive for the BEED study, published and maintained by me, **Nishtha Kalia**.
 
 - **Co-authored** the preprint [*Seizure Types or Recording Fingerprints?*](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736139) (SSRN, 2026), which reports the provenance audit and the leakage-aware benchmark in this repository.
@@ -30,20 +31,20 @@ This is my research archive for the BEED study, published and maintained by me, 
 - **Built** an [interactive results explorer](https://nishthaakalia.github.io/beed-ml-study/) (static site, no backend) from the real result files, with a block-size leakage slider, a real-EEG row viewer and a model size/latency table.
 - **Documented** the work with an extended `docs/` set and a figure gallery in [`docs/screenshots/`](docs/screenshots/).
 
-## 🔬 Research highlights
-This repository is part of my research portfolio: see **[🔬 Research Experience on my profile](https://github.com/nishthaakalia/nishthaakalia#--research-experience)** for all my projects and publications.
+## Research highlights
+This repository is part of my research portfolio: see **[Research Experience on my profile](https://github.com/nishthaakalia/nishthaakalia#research-experience)** for all my projects and publications.
 - Co-authored the preprint [Seizure Types or Recording Fingerprints? A Provenance Audit and Leakage-aware Benchmark of Classifiers on the Bangalore EEG Epilepsy Dataset](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736139) ([SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736139)).
 - Published the research archive, a reproducible quickstart and the [live results explorer](https://nishthaakalia.github.io/beed-ml-study/).
 - Research carried out during the joint IIT Ropar × NIELIT Ropar 6-Month Industrial Training and Certification Program in AI & ML.
 
-## 📌 Overview
+## Overview
 The Bangalore EEG Epilepsy Dataset (BEED, UCI doi:10.24432/C5K33B) is used to report very high seizure-type
 classification scores. This study audits the dataset's **provenance** (its healthy class appears to be taken from the
 Bonn EEG data), measures **temporal leakage** from row-level random splits, and benchmarks lightweight classifiers
 under a **leakage-aware protocol** (grouped/blocked splits with purging, nested tuning, rolling-origin evaluation,
 cluster bootstrap).
 
-## 🔑 Key findings
+## Key findings
 *(numbers from `Version 2/CHANGES_v2.md` and `Version 1/code_v1/results/`)*
 
 | Item | Result |
@@ -60,7 +61,7 @@ cluster bootstrap).
 
 See [`docs/results.md`](docs/results.md).
 
-## 🖼️ Screenshots and figures
+## Screenshots and figures
 All figures were produced by the study code or the quickstart; the page screenshots were taken from the deployed site.
 
 | | |
@@ -70,7 +71,7 @@ All figures were produced by the study code or the quickstart; the page screensh
 | ![Quickstart: random vs blocked macro-F1](docs/screenshots/quickstart_random_vs_blocked.png) | ![Quickstart: 1-NN macro-F1 vs block size](docs/screenshots/quickstart_block_size.png) |
 | ![Explorer: leakage versus block size](docs/screenshots/site_explorer_blocksize.png) | ![Explorer: real EEG rows](docs/screenshots/site_explorer_eeg.png) |
 
-## 🚀 Quickstart
+## Quickstart
 ```bash
 git clone https://github.com/nishthaakalia/beed-ml-study.git
 cd beed-ml-study/quickstart
@@ -97,10 +98,10 @@ python run_all.py
 ```
 Details: [`docs/reproducing.md`](docs/reproducing.md).
 
-## 🌐 Live results explorer
+## Live results explorer
 [https://nishthaakalia.github.io/beed-ml-study/](https://nishthaakalia.github.io/beed-ml-study/) is a static page (HTML, CSS and JavaScript only; no backend, no sign-up). Its data file is built from the real result CSVs by [`web/build_data.py`](web/build_data.py).
 
-## 📂 Repository structure
+## Repository structure
 ```
 index.html, web/              static results explorer (GitHub Pages)
 quickstart/                   reproducible quickstart pipeline, requirements.txt, results and figures
@@ -115,7 +116,7 @@ Version 2/
 docs/                         extended documentation and screenshots
 ```
 
-## 📚 Documentation
+## Documentation
 | Page | Contents |
 |---|---|
 | [docs/data.md](docs/data.md) | BEED and Bonn data, structure, provenance, licences |
@@ -125,7 +126,7 @@ docs/                         extended documentation and screenshots
 | [docs/versions.md](docs/versions.md) | What Version 1, Version 2 and IJCRT contain |
 | [docs/faq.md](docs/faq.md) | FAQ and limitations |
 
-## 📄 Papers
+## Papers
 
 - [Seizure Types or Recording Fingerprints? A Provenance Audit and Leakage-aware Benchmark of Classifiers on the Bangalore EEG Epilepsy Dataset](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736139). [SSRN preprint](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736139), 2026. *(this project)*
 - [Memorised, Not Diagnosed? Auditing Near-duplicate Leakage, Calibration and Explanation Faithfulness in Brain Tumour MRI Classification](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736020). [SSRN preprint](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736020), 2026.
@@ -135,21 +136,22 @@ docs/                         extended documentation and screenshots
 - [From Rule-Based Systems to Retrieval-Augmented LLMs: A Comparative Review of AI Approaches for Maize Pest and Disease Management in Punjab](https://ceapress.org/index.php/cpgdpe/article/view/428). [Cadernos de Pós-Graduação em Direito Político e Econômico](https://ceapress.org/index.php/cpgdpe/article/view/428), 2026.
 - [Wind-Aware Multi-Agent UAV Coordination for Targeted Pesticide Application: A Chemical Exposure and Occupational Health Risk Assessment for Fall Armyworm Management in Spring Maize, Punjab](https://jchr.org/index.php/JCHR/article/view/16788). [Journal of Chemical Health Risks](https://jchr.org/index.php/JCHR/article/view/16788), 2026.
 
-## 📝 Citation
+## Citation
 
 **Author · Profile:** [Nishtha Kalia](https://github.com/nishthaakalia)
 See [`CITATION.cff`](CITATION.cff) (GitHub shows a "Cite this repository" button).
 
-## ⚖️ Licence
+## Licence
 Code and documentation: MIT © 2026 Nishtha Kalia. Datasets remain under their original licences (see `docs/data.md`).
 
-## 🔗 Other repositories by Nishtha Kalia
+## Other repositories by Nishtha Kalia
 
 | Repository | Description | Live |
 |---|---|---|
 | [nishthaakalia](https://github.com/nishthaakalia/nishthaakalia) | My GitHub profile: Computer Vision & medical imaging AI portfolio, projects, publications and preprints | [profile](https://github.com/nishthaakalia) |
-| [brain-tumor-mri-classification](https://github.com/nishthaakalia/brain-tumor-mri-classification) | Brain tumour MRI classification (glioma, meningioma, pituitary, no tumour): near-duplicate leakage audit, calibrated EfficientNet-B0, 6 sanity-checked XAI methods, in-browser ONNX demo | [▶ open](https://nishthaakalia.github.io/brain-tumor-mri-classification/) |
-| [beed-ml-study](https://github.com/nishthaakalia/beed-ml-study) | Bangalore EEG Epilepsy Dataset (BEED): provenance audit, temporal-leakage analysis and leakage-aware benchmark of seizure-type classifiers, with an interactive results explorer | [▶ open](https://nishthaakalia.github.io/beed-ml-study/) |
-| [pan-cancer-classification](https://github.com/nishthaakalia/pan-cancer-classification) | Pan-cancer tumour-type classification on UCI TCGA RNA-Seq: leakage, equivalence, calibration, conformal reliability and data efficiency, with an interactive results explorer | [▶ open](https://nishthaakalia.github.io/pan-cancer-classification/) |
+| [nishthaakalia.github.io](https://github.com/nishthaakalia/nishthaakalia.github.io) | Portfolio website: Computer Vision & Deep Learning Engineer (Medical Imaging AI), projects, research and publications | [Open](https://nishthaakalia.github.io/) |
+| [brain-tumor-mri-classification](https://github.com/nishthaakalia/brain-tumor-mri-classification) | Brain tumour MRI classification (glioma, meningioma, pituitary, no tumour): near-duplicate leakage audit, calibrated EfficientNet-B0, 6 sanity-checked XAI methods, in-browser ONNX demo | [Open](https://nishthaakalia.github.io/brain-tumor-mri-classification/) |
+| [beed-ml-study](https://github.com/nishthaakalia/beed-ml-study) | Bangalore EEG Epilepsy Dataset (BEED): provenance audit, temporal-leakage analysis and leakage-aware benchmark of seizure-type classifiers, with an interactive results explorer | [Open](https://nishthaakalia.github.io/beed-ml-study/) |
+| [pan-cancer-classification](https://github.com/nishthaakalia/pan-cancer-classification) | Pan-cancer tumour-type classification on UCI TCGA RNA-Seq: leakage, equivalence, calibration, conformal reliability and data efficiency, with an interactive results explorer | [Open](https://nishthaakalia.github.io/pan-cancer-classification/) |
 | [responsible-ai-uci-adult](https://github.com/nishthaakalia/responsible-ai-uci-adult) | Responsible AI audit on UCI Adult: fairness with bootstrap CIs, SHAP/LIME/permutation explanation audit, governance crosswalk | — |
 | [Agentic-Engineering-Ebook](https://github.com/nishthaakalia/Agentic-Engineering-Ebook) | *Agentic Engineering*: a practical notebook-book on building secure, human-centred multi-tenant SaaS with AI coding agents (my role: contributor) | — |
