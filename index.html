@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BEED ML Study · Shortcuts and temporal leakage in EEG seizure classification · Nishtha Kalia</title>
+<meta name="description" content="Provenance audit and leakage-aware benchmark of seizure-type classifiers on the Bangalore EEG Epilepsy Dataset (BEED): interactive results explorer, figures, paper link and a reproducible quickstart. By Nishtha Kalia.">
+<meta name="keywords" content="EEG, epilepsy, seizure classification, data leakage, temporal leakage, BEED, machine learning, LightGBM, provenance audit, Nishtha Kalia">
+<meta property="og:title" content="BEED ML Study: shortcuts and temporal leakage in EEG seizure classification">
+<meta property="og:description" content="Interactive results explorer for a leakage-aware benchmark on the Bangalore EEG Epilepsy Dataset.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nishthaakalia.github.io/beed-ml-study/">
+<link rel="canonical" href="https://nishthaakalia.github.io/beed-ml-study/">
+<link rel="icon" href="web/rose.png">
+<link rel="stylesheet" href="web/style.css">
+</head>
+<body>
+<header class="hero">
+  <img class="rose" src="web/rose.png" alt="Blue rose icon">
+  <h1>BEED ML Study</h1>
+  <p class="sub">Shortcuts and temporal leakage in the Bangalore EEG Epilepsy Dataset: a provenance audit and leakage-aware benchmark of lightweight seizure-type classifiers</p>
+  <div class="badges">
+    <a class="badge primary" href="#explorer">Open the results explorer</a>
+    <a class="badge" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736139">Preprint (SSRN)</a>
+    <a class="badge" href="https://github.com/nishthaakalia/beed-ml-study">GitHub repository</a>
+    <a class="badge" href="https://github.com/nishthaakalia">Nishtha Kalia</a>
+  </div>
+</header>
+<nav class="top"><a href="#overview">Overview</a><a href="#results">Results</a><a href="#explorer">Explorer</a><a href="#figures">Figures</a><a href="#papers">Papers</a><a href="#run">Run it</a></nav>
+<main>
+<section id="overview">
+  <h2>Overview</h2>
+  <p>The Bangalore EEG Epilepsy Dataset (BEED, UCI <a href="https://doi.org/10.24432/C5K33B">doi:10.24432/C5K33B</a>) is often used to report very high seizure-type classification scores. This study audits the dataset's <b>provenance</b> (its healthy class matches Bonn EEG segments), measures <b>temporal leakage</b> from row-level random splits, and benchmarks lightweight classifiers under a <b>leakage-aware protocol</b> (blocked splits with purging, nested tuning, rolling-origin evaluation and cluster bootstrap).</p>
+  <div class="grid" id="stats"></div>
+  <p class="note">Research carried out during the joint IIT Ropar × NIELIT Ropar 6-Month Industrial Training and Certification Program in AI &amp; ML. Every number on this page is read from the result files in this repository (<code>Version 1/code_v1/results/</code>) or produced by <code>quickstart/run_quickstart.py</code>.</p>
+</section>
+<img class="divider" src="web/divider.svg" alt="Decorative divider of blue roses and nemophila flowers">
+
+<section id="results">
+  <h2>Results <small>Cross-validated macro-F1 from the full study, by evaluation protocol</small></h2>
+  <div class="controls"><label>Task <select id="cvTask"><option value="4class">4 classes (H, GS, FS, SE)</option><option value="3class">3 seizure types (GS, FS, SE)</option></select></label></div>
+  <div id="cvBars"></div>
+  <p class="note">Random row-level splits reward models that memorise neighbouring rows of the same recording. Blocked splits hold out whole blocks, so the score reflects generalisation.</p>
+  <h3>Hold-out metrics</h3>
+  <div class="controls">
+    <label>Task <select id="hoTask"><option value="4class">4 classes</option><option value="3class">3 seizure types</option><option value="binary">binary</option></select></label>
+    <label>Features <select id="hoFeat"></select></label>
+  </div>
+  <div id="hoTable"></div>
+</section>
+
+<section id="explorer">
+  <h2>Interactive explorer <small>Pre-computed results and real data, running entirely in your browser</small></h2>
+  <div class="tabs" id="tabs"></div>
+  <div class="card" id="panel"></div>
+</section>
+
+<section id="figures">
+  <h2>Figures <small>Produced by the study code; also stored in <code>docs/screenshots/</code></small></h2>
+  <div class="figs">
+    <figure><img loading="lazy" src="docs/screenshots/study_holdout_bars.png" alt="Four-class hold-out macro-F1 by model for random and blocked splits"><figcaption>Hold-out macro-F1: random vs blocked split for each model.</figcaption></figure>
+    <figure><img loading="lazy" src="docs/screenshots/study_block_curve.png" alt="Macro-F1 as a function of held-out block size"><figcaption>Leakage shrinks as the held-out block grows.</figcaption></figure>
+    <figure><img loading="lazy" src="docs/screenshots/study_provenance.png" alt="A BEED healthy row matched exactly inside a Bonn EEG segment"><figcaption>Provenance audit: BEED class-0 rows match Bonn segments exactly.</figcaption></figure>
+    <figure><img loading="lazy" src="docs/screenshots/study_calibration.png" alt="Reliability diagrams for random and blocked splits"><figcaption>Calibration (reliability) under random and blocked splits.</figcaption></figure>
+    <figure><img loading="lazy" src="docs/screenshots/study_shap.png" alt="SHAP feature importance for LightGBM"><figcaption>Mean |SHAP| feature importance (LightGBM).</figcaption></figure>
+    <figure><img loading="lazy" src="docs/screenshots/study_confusion.png" alt="Confusion matrices for four-class and three-class tasks"><figcaption>Confusion matrices, random vs blocked.</figcaption></figure>
+    <figure><img loading="lazy" src="docs/screenshots/quickstart_random_vs_blocked.png" alt="Quickstart: random vs blocked macro-F1"><figcaption>Quickstart output: random vs blocked evaluation.</figcaption></figure>
+    <figure><img loading="lazy" src="docs/screenshots/quickstart_block_size.png" alt="Quickstart: 1-NN macro-F1 versus block size"><figcaption>Quickstart output: 1-NN macro-F1 vs block size.</figcaption></figure>
+  </div>
+</section>
+
+<section id="papers">
+  <h2>Papers</h2>
+  <ul class="papers">
+    <li class="here"><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736139">Seizure Types or Recording Fingerprints? A Provenance Audit and Leakage-aware Benchmark of Classifiers on the Bangalore EEG Epilepsy Dataset</a>. <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736139">SSRN preprint</a>, 2026. <em>(this project)</em></li>
+    <li><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736020">Memorised, Not Diagnosed? Auditing Near-duplicate Leakage, Calibration and Explanation Faithfulness in Brain Tumour MRI Classification</a>. <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736020">SSRN preprint</a>, 2026.</li>
+    <li><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736178">Leakage Hidden Behind the Ceiling? Equivalence, Conformal Reliability and Data Efficiency on the UCI TCGA Pan-Cancer RNA-Seq Dataset</a>. <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736178">SSRN preprint</a>, 2026.</li>
+    <li><a href="https://zenodo.org/records/23959426">An Integrated Responsible AI Framework for Fairness, Interpretability, and Ethical Governance: A Provenance-Anchored, Auditable Evaluation on the UCI Adult Benchmark</a>. <a href="https://zenodo.org/records/23959426">Zenodo</a>, 2026.</li>
+    <li><a href="https://ceapress.org/index.php/cpgdpe/article/view/428">From Rule-Based Systems to Retrieval-Augmented LLMs: A Comparative Review of AI Approaches for Maize Pest and Disease Management in Punjab</a>. <a href="https://ceapress.org/index.php/cpgdpe/article/view/428">Cadernos de Pós-Graduação em Direito Político e Econômico</a>, 2026.</li>
+    <li><a href="https://jchr.org/index.php/JCHR/article/view/16788">Wind-Aware Multi-Agent UAV Coordination for Targeted Pesticide Application: A Chemical Exposure and Occupational Health Risk Assessment for Fall Armyworm Management in Spring Maize, Punjab</a>. <a href="https://jchr.org/index.php/JCHR/article/view/16788">Journal of Chemical Health Risks</a>, 2026.</li>
+  </ul>
+</section>
+
+<section id="run">
+  <h2>Run it <small>Reproducible quickstart, about one minute on a laptop CPU</small></h2>
+<pre><code>git clone https://github.com/nishthaakalia/beed-ml-study.git
+cd beed-ml-study/quickstart
+pip install -r requirements.txt
+python run_quickstart.py          # writes results/ and figures/
+python run_quickstart.py --quick  # smoke test</code></pre>
+  <p>The full pipeline (about 1–1.5 h on 8 cores) is in <code>Version 1/code_v1/</code>: <code>python run_all.py</code>.</p>
+</section>
+</main>
+<footer>
+  <img src="web/garland.svg" alt="Garland of blue roses and nemophila flowers" style="width:min(520px,80%)"><br>
+  Code and documentation: MIT © 2026 Nishtha Kalia · Datasets keep their original licences ·
+  <a href="https://github.com/nishthaakalia/beed-ml-study">GitHub</a> · <a href="https://github.com/nishthaakalia">Profile</a>
+</footer>
+<script src="web/common.js"></script>
+<script src="web/data.js"></script>
+<script src="web/app.js"></script>
+</body>
+</html>
