@@ -31,7 +31,7 @@ This is my research archive for the BEED study, published and maintained by me, 
 - **Documented** the work with an extended `docs/` set and a figure gallery in [`docs/screenshots/`](docs/screenshots/).
 
 ## 🔬 Research highlights
-This repository is part of my research portfolio: see **[🔬 Research Experience on my profile](https://github.com/nishthaakalia/nishthaakalia#-research-experience)** for all my projects and publications.
+This repository is part of my research portfolio: see **[🔬 Research Experience on my profile](https://github.com/nishthaakalia/nishthaakalia#--research-experience)** for all my projects and publications.
 - Co-authored the preprint [Seizure Types or Recording Fingerprints? A Provenance Audit and Leakage-aware Benchmark of Classifiers on the Bangalore EEG Epilepsy Dataset](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736139) ([SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736139)).
 - Published the research archive, a reproducible quickstart and the [live results explorer](https://nishthaakalia.github.io/beed-ml-study/).
 - Research carried out during the joint IIT Ropar × NIELIT Ropar 6-Month Industrial Training and Certification Program in AI & ML.
