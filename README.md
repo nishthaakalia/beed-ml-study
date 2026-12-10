@@ -18,8 +18,6 @@
 
 </div>
 
-> Research work carried out as part of the **6-Month Industrial Training & Certification Program in Artificial Intelligence and Machine Learning**, jointly offered by [IIT Ropar](https://www.iitrpr.ac.in/) and [NIELIT Ropar](https://www.nielit.gov.in/ropar/), under MeitY, Govt. of India.
-
 ---
 
 ## What I built
@@ -35,7 +33,6 @@ This is my research archive for the BEED study, published and maintained by me, 
 This repository is part of my research portfolio: see **[Research Experience on my profile](https://github.com/nishthaakalia/nishthaakalia#research-experience)** for all my projects and publications.
 - Co-authored the preprint [Seizure Types or Recording Fingerprints? A Provenance Audit and Leakage-aware Benchmark of Classifiers on the Bangalore EEG Epilepsy Dataset](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736139) ([SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736139)).
 - Published the research archive, a reproducible quickstart and the [live results explorer](https://nishthaakalia.github.io/beed-ml-study/).
-- Research carried out during the joint IIT Ropar × NIELIT Ropar 6-Month Industrial Training and Certification Program in AI & ML.
 
 ## Overview
 The Bangalore EEG Epilepsy Dataset (BEED, UCI doi:10.24432/C5K33B) is used to report very high seizure-type
