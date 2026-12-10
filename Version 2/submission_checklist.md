@@ -3,7 +3,7 @@
 Checked against the full-paper guidelines (all 23 sections) and nielitbioai.org on 16 Oct 2026. The website adds only: submission through Microsoft CMT, double-blind review, and the dates. There is no template, copyright form, page limit or plagiarism threshold published.
 
 ## Files to upload
-- paper_v2/BEED_paper_review_anonymised_v2.docx + .pdf (double-blind) **or** BEED_paper_camera_ready_v2.docx + .pdf (if author details are required)
+- paper_v2/BEED_paper_review_anonymised_v2.docx + .pdf (double-blind); published preprint: [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736139)
 - supplementary_v2/BEED_supplementary_v2.docx + .pdf
 - supplementary_v2/BEED_code_S1_review_v2.zip (only if the portal allows it)
 - cover_letter/BEED_cover_letter_v2.docx / .pdf (if asked for)

@@ -4,7 +4,7 @@ This file is for Nishtha Kalia only. The paper and supplement themselves are wri
 reference to an earlier version.
 
 Files in this folder:
-- `paper_v2/BEED_paper_camera_ready_v2.docx` / `.pdf` (26 pages)
+- camera-ready draft removed; see the published preprint on [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736139) (see `paper_v2/README.md`)
 - `paper_v2/BEED_paper_review_anonymised_v2.docx` / `.pdf` (26 pages; for CMT double-blind upload)
 - `supplementary_v2/BEED_supplementary_v2.docx` / `.pdf` (29 pages)
 - `supplementary_v2/BEED_code_S1_review_v2.zip` (Supplementary File S1, code and results archive, 14.6 MB)
@@ -127,7 +127,7 @@ sbbsindia.in/docs/BioAi-2026__compressed.pdf). The paper body is ≈ 5,400 words
 - Conclusion recommendation (v): pre-specify the model and report rolling-origin or CV estimates.
 - Limitations: selection-rule timing, integer-lattice artefact, partial CHB-MIT search, deep-model shortcuts.
 - SHAP/ablation labelled as a descriptive LightGBM with default settings.
-- Camera-ready byline: Nishtha Kalia's name, affiliation, email, ORCID; co-author/supervisor placeholders remain.
+- Camera-ready byline: author name, affiliation, email and ORCID; co-author/supervisor placeholders remain.
 - Anonymised version: author block and acknowledgements removed, repository link withheld, DOCX creator/lastModifiedBy
   and PDF Author empty, identity search clean (DOCX, PDF, supplement, zip).
 
