@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 title: "Shortcuts and Temporal Leakage in the Bangalore EEG Epilepsy Dataset: a Provenance Audit and Leakage-Aware Benchmark of Lightweight Seizure-Type Classifiers"
-abstract: "Provenance audit and leakage-aware benchmark of seizure-type classifiers on the Bangalore EEG Epilepsy Dataset (BEED)."
+abstract: "Provenance audit and leakage-aware benchmark of seizure-type classifiers on the Bangalore EEG Epilepsy Dataset (BEED). Built during the Joint Certificate Programme in AI & ML (IIT Ropar × NIELIT Ropar)."
 type: software
 authors:
   - family-names: Kalia
